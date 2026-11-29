@@ -2,7 +2,7 @@
 
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:open_file/open_file.dart';
 import 'package:path/path.dart' as p;
 import 'package:pdfrx/pdfrx.dart';
@@ -176,10 +176,9 @@ class _UniversalFileViewerState extends State<UniversalFileViewer> {
       case FileType.pdf:
         return PdfViewer.file(
           file.path,
-          params: const PdfViewerParams(margin: 32),
+          params: const PdfViewerParams(),
         );
       case FileType.word:
-        // DOC binary files are not handled by the DOCX parser.
         if (p.extension(file.path).toLowerCase() == '.doc') {
           return _unsupportedView(
             'Legacy .doc preview is not supported yet.',

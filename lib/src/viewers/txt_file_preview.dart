@@ -1,6 +1,6 @@
 import 'dart:io';
 
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 
 /// A widget that displays the contents of a TXT file specified by the file path.
 class TxtPreviewScreen extends StatefulWidget {

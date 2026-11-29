@@ -2,7 +2,7 @@ import 'dart:io';
 
 import 'package:excel_community/excel_community.dart' as exc;
 import 'package:flutter/foundation.dart'; // Import compute()
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:universal_file_viewer/src/core/file_type_detector.dart';
 import 'package:universal_file_viewer/src/widgets/shimmer_widget.dart';
 
