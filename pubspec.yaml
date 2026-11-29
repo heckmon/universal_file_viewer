@@ -1,12 +1,11 @@
 name: universal_file_viewer
 description: "A Flutter package to preview local and remote files with inline viewers and external fallback."
-version: 0.1.7
+version: 0.2.0
 homepage: https://github.com/Shonu72/
 repository: https://github.com/Shonu72/universal_file_viewer
 
 environment:
   sdk: ">=3.13.0 <4.0.0"
-  flutter: ">=1.17.0"
 
 platforms:
   android:
@@ -26,7 +25,7 @@ dependencies:
   http: ^1.6.0
   flutter_markdown_plus: ^1.0.12
   material_ui: any
-  
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
